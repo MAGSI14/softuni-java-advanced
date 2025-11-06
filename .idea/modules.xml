@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/ExamPrroblems/ExamPrroblems.iml" filepath="$PROJECT_DIR$/ExamPrroblems/ExamPrroblems.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Exam_18_02_23/Exam_18_02_23.iml" filepath="$PROJECT_DIR$/Exam_18_02_23/Exam_18_02_23.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JavaAdvanced.iml" filepath="$PROJECT_DIR$/JavaAdvanced.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../SaitUNI/SaitUNI.iml" filepath="$PROJECT_DIR$/../SaitUNI/SaitUNI.iml" />
+      <module fileurl="file://$PROJECT_DIR$/_01_StacksQueues/_01_StacksQueues.iml" filepath="$PROJECT_DIR$/_01_StacksQueues/_01_StacksQueues.iml" />
+      <module fileurl="file://$PROJECT_DIR$/_02_StacksQueuesExercise/_02_StacksQueuesExercise.iml" filepath="$PROJECT_DIR$/_02_StacksQueuesExercise/_02_StacksQueuesExercise.iml" />
+      <module fileurl="file://$PROJECT_DIR$/_03_MultidimenionalArrays/_03_MultidimenionalArrays.iml" filepath="$PROJECT_DIR$/_03_MultidimenionalArrays/_03_MultidimenionalArrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/_04_MultidimesionalArraysExercise/_04_MultidimesionalArraysExercise.iml" filepath="$PROJECT_DIR$/_04_MultidimesionalArraysExercise/_04_MultidimesionalArraysExercise.iml" />
+      <module fileurl="file://$PROJECT_DIR$/_05_SetsAndMapsAdvanced/_05_SetsAndMapsAdvanced.iml" filepath="$PROJECT_DIR$/_05_SetsAndMapsAdvanced/_05_SetsAndMapsAdvanced.iml" />
+      <module fileurl="file://$PROJECT_DIR$/_06_SetsAndMapsAdvancedExercise/_06_SetsAndMapsAdvancedExercise.iml" filepath="$PROJECT_DIR$/_06_SetsAndMapsAdvancedExercise/_06_SetsAndMapsAdvancedExercise.iml" />
+      <module fileurl="file://$PROJECT_DIR$/_07_StreamsFilesAndDirectories/_07_StreamsFilesAndDirectories.iml" filepath="$PROJECT_DIR$/_07_StreamsFilesAndDirectories/_07_StreamsFilesAndDirectories.iml" />
+      <module fileurl="file://$PROJECT_DIR$/_08_StreamsFilesAndDirectoriesExercise/_08_StreamsFilesAndDirectoriesExercise.iml" filepath="$PROJECT_DIR$/_08_StreamsFilesAndDirectoriesExercise/_08_StreamsFilesAndDirectoriesExercise.iml" />
+      <module fileurl="file://$PROJECT_DIR$/_09_FunctionalProgramming/_09_FunctionalProgramming.iml" filepath="$PROJECT_DIR$/_09_FunctionalProgramming/_09_FunctionalProgramming.iml" />
+      <module fileurl="file://$PROJECT_DIR$/_10_FunctionalProgrammingExercise/_10_FunctionalProgrammingExercise.iml" filepath="$PROJECT_DIR$/_10_FunctionalProgrammingExercise/_10_FunctionalProgrammingExercise.iml" />
+      <module fileurl="file://$PROJECT_DIR$/_11_DefiningClasses/_11_DefiningClasses.iml" filepath="$PROJECT_DIR$/_11_DefiningClasses/_11_DefiningClasses.iml" />
+      <module fileurl="file://$PROJECT_DIR$/_12_DefiningClassesExercise/_12_DefiningClassesExercise.iml" filepath="$PROJECT_DIR$/_12_DefiningClassesExercise/_12_DefiningClassesExercise.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../lilovski/lilovski.iml" filepath="$PROJECT_DIR$/../lilovski/lilovski.iml" />
+    </modules>
+  </component>
+</project>
